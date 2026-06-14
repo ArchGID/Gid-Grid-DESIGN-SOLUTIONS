@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gid-Grid Design Solutions | Engineering Excellence</title>
+
+<meta name="description" content="Gid-Grid Design Solutions provides Electrical Engineering, Renewable Energy, Automation, Consultancy and Technical Design Services.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#333;
+}
+
+header{
+background:#0f172a;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+nav{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 20px;
+}
+
+.logo{
+color:#fff;
+font-size:1.5rem;
+font-weight:700;
+}
+
+.logo span{
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(15,23,42,.85),rgba(15,23,42,.85)),
+url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+max-width:800px;
+color:white;
+}
+
+.hero h1{
+font-size:3.5rem;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 32px;
+background:#38bdf8;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#0284c7;
+}
+
+section{
+padding:90px 20px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:50px;
+color:#0f172a;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:15px;
+}
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.service{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.service:hover{
+transform:translateY(-8px);
+}
+
+.service h3{
+margin-bottom:15px;
+color:#0f172a;
+}
+
+.stats{
+background:#0f172a;
+color:white;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+text-align:center;
+}
+
+.stat h2{
+font-size:3rem;
+color:#38bdf8;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact-info{
+margin-top:30px;
+}
+
+.contact-info p{
+margin:10px 0;
+font-size:1.1rem;
+}
+
+footer{
+background:#020617;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.4rem;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">Gid-Grid <span>Design Solutions</span></div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Engineering Tomorrow's Solutions Today</h1>
+
+<p>
+Professional Electrical Engineering, Renewable Energy,
+Automation and Technical Consultancy Services.
+</p>
+
+<a href="#contact" class="btn">Get In Touch</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="container">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<div>
+
+<h3>Who We Are</h3>
+
+<br>
+
+<p>
+Gid-Grid Design Solutions is an innovative engineering consultancy
+dedicated to delivering reliable, efficient and sustainable
+engineering solutions. We specialize in electrical engineering,
+renewable energy systems, industrial automation, technical design,
+project management and engineering consultancy services.
+</p>
+
+<br>
+
+<p>
+Our mission is to empower homes, businesses and industries through
+smart engineering solutions that drive growth, sustainability and
+operational excellence.
+</p>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<div class="container">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="services-grid">
+
+<div class="service">
+<h3>⚡ Electrical System Design</h3>
+<p>Professional electrical installation and power distribution design.</p>
+</div>
+
+<div class="service">
+<h3>☀ Renewable Energy</h3>
+<p>Solar PV design, energy audits and sustainable power solutions.</p>
+</div>
+
+<div class="service">
+<h3>🤖 Automation Systems</h3>
+<p>Industrial automation, PLC programming and control systems.</p>
+</div>
+
+<div class="service">
+<h3>📊 Power System Analysis</h3>
+<p>Load flow studies, system optimization and energy management.</p>
+</div>
+
+<div class="service">
+<h3>📐 Technical Design</h3>
+<p>CAD drawings, engineering designs and project documentation.</p>
+</div>
+
+<div class="service">
+<h3>🏢 Consultancy</h3>
+<p>Expert engineering advisory and project implementation support.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="container">
+
+<div class="stats-grid">
+
+<div class="stat">
+<h2>100%</h2>
+<p>Professionalism</p>
+</div>
+
+<div class="stat">
+<h2>24/7</h2>
+<p>Client Support</p>
+</div>
+
+<div class="stat">
+<h2>∞</h2>
+<p>Innovation</p>
+</div>
+
+<div class="stat">
+<h2>100%</h2>
+<p>Commitment</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="container contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<p>
+Let's discuss your next engineering project.
+</p>
+
+<div class="contact-info">
+
+<p>📞 +254 741 725 314</p>
+
+<p>📧 askenggidy@gmail.com</p>
+
+<p>📍 Chuka, Kenya</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Gid-Grid Design Solutions. All Rights Reserved.
+</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/254741725314"
+target="_blank">
+WhatsApp Us
+</a>
+
+</body>
+</html>
